@@ -6,6 +6,8 @@
 ## Daily Meetings
 [Daily meeting 24 10 2018](https://github.com/Menuing/menuing-api/wiki/Daily-meeting-(24-10-2018))
 
+[Daily meeting 25 10 2018](https://github.com/Menuing/menuing-api/wiki/Daily-meeting-(25-10-2018))
+
 ## Sprint Reviews
 
 ## Sprint Retrospective
